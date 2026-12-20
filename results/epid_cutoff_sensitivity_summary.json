@@ -1,0 +1,54 @@
+{
+ "baseline_local_EPID": [
+  "Guerrero 2023",
+  "Guerrero 2024",
+  "Yucatán 2023"
+ ],
+ "one_at_a_time_scenarios": 40,
+ "one_at_a_time_scenarios_changing_any_classification": 0,
+ "one_at_a_time_changes": [],
+ "joint_combinations": 3125,
+ "joint_combinations_identical_to_baseline": 2875,
+ "joint_percent_identical": 92.0,
+ "joint_distribution_of_number_of_local_EPID": {
+  "3": 2875,
+  "4": 250
+ },
+ "joint_by_state_year": {
+  "Guerrero 2022": 8.0,
+  "Guerrero 2023": 100.0,
+  "Guerrero 2024": 100.0,
+  "Guerrero 2025": 0.0,
+  "Yucatán 2022": 0.0,
+  "Yucatán 2023": 100.0,
+  "Yucatán 2024": 0.0,
+  "Yucatán 2025": 0.0,
+  "Mexico City 2022": 0.0,
+  "Mexico City 2023": 0.0,
+  "Mexico City 2024": 0.0,
+  "Mexico City 2025": 0.0
+ },
+ "trigger": [
+  {
+   "trigger_level": 2,
+   "n_local_EPID": 7,
+   "local_EPID": "Guerrero 2022; Guerrero 2023; Guerrero 2024; Guerrero 2025; Yucatán 2022; Yucatán 2023; Yucatán 2025",
+   "agreement_literal": 9,
+   "agreement_transmission_linked": 8
+  },
+  {
+   "trigger_level": 3,
+   "n_local_EPID": 3,
+   "local_EPID": "Guerrero 2023; Guerrero 2024; Yucatán 2023",
+   "agreement_literal": 11,
+   "agreement_transmission_linked": 12
+  },
+  {
+   "trigger_level": 4,
+   "n_local_EPID": 1,
+   "local_EPID": "Yucatán 2023",
+   "agreement_literal": 9,
+   "agreement_transmission_linked": 10
+  }
+ ]
+}

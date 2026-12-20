@@ -1,0 +1,13 @@
+state_year,baseline_local_EPID,combinations,classified_local_EPID,percent_local_EPID,percent_same_as_baseline
+Guerrero 2022,0,3125,250,8.0,92.0
+Guerrero 2023,1,3125,3125,100.0,100.0
+Guerrero 2024,1,3125,3125,100.0,100.0
+Guerrero 2025,0,3125,0,0.0,100.0
+Yucatán 2022,0,3125,0,0.0,100.0
+Yucatán 2023,1,3125,3125,100.0,100.0
+Yucatán 2024,0,3125,0,0.0,100.0
+Yucatán 2025,0,3125,0,0.0,100.0
+Mexico City 2022,0,3125,0,0.0,100.0
+Mexico City 2023,0,3125,0,0.0,100.0
+Mexico City 2024,0,3125,0,0.0,100.0
+Mexico City 2025,0,3125,0,0.0,100.0

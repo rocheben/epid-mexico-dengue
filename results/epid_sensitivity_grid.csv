@@ -1,0 +1,133 @@
+scenario,group,state,year,label,incidence,sanitary,social,economic,epid,deployed,agrees
+"Primary (closure, CONAPO 2020-2070, CFR)",Primary,Guerrero,2022,Guerrero 2022,25.4,2,3,2,0,0,1
+"Primary (closure, CONAPO 2020-2070, CFR)",Primary,Guerrero,2023,Guerrero 2023,145.7,4,4,3,1,1,1
+"Primary (closure, CONAPO 2020-2070, CFR)",Primary,Guerrero,2024,Guerrero 2024,194.9,5,3,3,1,1,1
+"Primary (closure, CONAPO 2020-2070, CFR)",Primary,Guerrero,2025,Guerrero 2025,14.2,3,3,2,0,0,1
+"Primary (closure, CONAPO 2020-2070, CFR)",Primary,Yucatan,2022,Yucatán 2022,21.4,2,3,2,0,0,1
+"Primary (closure, CONAPO 2020-2070, CFR)",Primary,Yucatan,2023,Yucatán 2023,427.9,4,4,5,1,1,1
+"Primary (closure, CONAPO 2020-2070, CFR)",Primary,Yucatan,2024,Yucatán 2024,15.2,1,3,2,0,0,1
+"Primary (closure, CONAPO 2020-2070, CFR)",Primary,Yucatan,2025,Yucatán 2025,8.0,2,2,2,0,1,0
+"Primary (closure, CONAPO 2020-2070, CFR)",Primary,Mexico City,2022,Mexico City 2022,0.0,1,1,1,0,0,1
+"Primary (closure, CONAPO 2020-2070, CFR)",Primary,Mexico City,2023,Mexico City 2023,0.0,1,1,1,0,0,1
+"Primary (closure, CONAPO 2020-2070, CFR)",Primary,Mexico City,2024,Mexico City 2024,0.0,1,1,1,0,0,1
+"Primary (closure, CONAPO 2020-2070, CFR)",Primary,Mexico City,2025,Mexico City 2025,0.0,1,1,1,0,0,1
+INEGI 2020 denominators,Denominator,Guerrero,2022,Guerrero 2022,25.8,2,3,2,0,0,1
+INEGI 2020 denominators,Denominator,Guerrero,2023,Guerrero 2023,148.3,4,4,3,1,1,1
+INEGI 2020 denominators,Denominator,Guerrero,2024,Guerrero 2024,198.5,5,3,3,1,1,1
+INEGI 2020 denominators,Denominator,Guerrero,2025,Guerrero 2025,14.5,3,3,2,0,0,1
+INEGI 2020 denominators,Denominator,Yucatan,2022,Yucatán 2022,22.3,2,3,2,0,0,1
+INEGI 2020 denominators,Denominator,Yucatan,2023,Yucatán 2023,452.1,4,4,5,1,1,1
+INEGI 2020 denominators,Denominator,Yucatan,2024,Yucatán 2024,16.3,1,3,2,0,0,1
+INEGI 2020 denominators,Denominator,Yucatan,2025,Yucatán 2025,8.7,2,2,2,0,1,0
+INEGI 2020 denominators,Denominator,Mexico City,2022,Mexico City 2022,0.0,1,1,1,0,0,1
+INEGI 2020 denominators,Denominator,Mexico City,2023,Mexico City 2023,0.0,1,1,1,0,0,1
+INEGI 2020 denominators,Denominator,Mexico City,2024,Mexico City 2024,0.0,1,1,1,0,0,1
+INEGI 2020 denominators,Denominator,Mexico City,2025,Mexico City 2025,0.0,1,1,1,0,0,1
+Panorama-implied denominators (CONAPO 2010-2030),Denominator,Guerrero,2022,Guerrero 2022,24.8,2,3,2,0,0,1
+Panorama-implied denominators (CONAPO 2010-2030),Denominator,Guerrero,2023,Guerrero 2023,142.3,4,4,3,1,1,1
+Panorama-implied denominators (CONAPO 2010-2030),Denominator,Guerrero,2024,Guerrero 2024,190.1,5,3,3,1,1,1
+Panorama-implied denominators (CONAPO 2010-2030),Denominator,Guerrero,2025,Guerrero 2025,13.8,3,3,2,0,0,1
+Panorama-implied denominators (CONAPO 2010-2030),Denominator,Yucatan,2022,Yucatán 2022,22.4,2,3,2,0,0,1
+Panorama-implied denominators (CONAPO 2010-2030),Denominator,Yucatan,2023,Yucatán 2023,449.9,4,4,5,1,1,1
+Panorama-implied denominators (CONAPO 2010-2030),Denominator,Yucatan,2024,Yucatán 2024,16.0,1,3,2,0,0,1
+Panorama-implied denominators (CONAPO 2010-2030),Denominator,Yucatan,2025,Yucatán 2025,8.4,2,2,2,0,1,0
+Panorama-implied denominators (CONAPO 2010-2030),Denominator,Mexico City,2022,Mexico City 2022,0.0,1,1,1,0,0,1
+Panorama-implied denominators (CONAPO 2010-2030),Denominator,Mexico City,2023,Mexico City 2023,0.0,1,1,1,0,0,1
+Panorama-implied denominators (CONAPO 2010-2030),Denominator,Mexico City,2024,Mexico City 2024,0.0,1,1,1,0,0,1
+Panorama-implied denominators (CONAPO 2010-2030),Denominator,Mexico City,2025,Mexico City 2025,0.0,1,1,1,0,0,1
+Week-52/53 vintage,Data vintage,Guerrero,2022,Guerrero 2022,25.0,2,3,2,0,0,1
+Week-52/53 vintage,Data vintage,Guerrero,2023,Guerrero 2023,116.0,3,4,3,1,1,1
+Week-52/53 vintage,Data vintage,Guerrero,2024,Guerrero 2024,193.2,4,3,3,1,1,1
+Week-52/53 vintage,Data vintage,Guerrero,2025,Guerrero 2025,14.2,3,3,2,0,0,1
+Week-52/53 vintage,Data vintage,Yucatan,2022,Yucatán 2022,20.4,1,3,2,0,0,1
+Week-52/53 vintage,Data vintage,Yucatan,2023,Yucatán 2023,426.5,4,4,5,1,1,1
+Week-52/53 vintage,Data vintage,Yucatan,2024,Yucatán 2024,14.8,1,3,2,0,0,1
+Week-52/53 vintage,Data vintage,Yucatan,2025,Yucatán 2025,7.9,3,2,2,0,1,0
+Week-52/53 vintage,Data vintage,Mexico City,2022,Mexico City 2022,0.0,1,1,1,0,0,1
+Week-52/53 vintage,Data vintage,Mexico City,2023,Mexico City 2023,0.0,1,1,1,0,0,1
+Week-52/53 vintage,Data vintage,Mexico City,2024,Mexico City 2024,0.0,1,1,1,0,0,1
+Week-52/53 vintage,Data vintage,Mexico City,2025,Mexico City 2025,0.0,1,1,1,0,0,1
+Notified × national confirmation fraction,Case definition,Guerrero,2022,Guerrero 2022,21.9,2,3,2,0,0,1
+Notified × national confirmation fraction,Case definition,Guerrero,2023,Guerrero 2023,122.6,4,4,3,1,1,1
+Notified × national confirmation fraction,Case definition,Guerrero,2024,Guerrero 2024,293.8,4,4,5,1,1,1
+Notified × national confirmation fraction,Case definition,Guerrero,2025,Guerrero 2025,36.2,3,3,2,0,0,1
+Notified × national confirmation fraction,Case definition,Yucatan,2022,Yucatán 2022,17.1,2,3,2,0,0,1
+Notified × national confirmation fraction,Case definition,Yucatan,2023,Yucatán 2023,418.9,4,4,5,1,1,1
+Notified × national confirmation fraction,Case definition,Yucatan,2024,Yucatán 2024,51.3,2,3,3,0,0,1
+Notified × national confirmation fraction,Case definition,Yucatan,2025,Yucatán 2025,25.0,2,3,2,0,1,0
+Notified × national confirmation fraction,Case definition,Mexico City,2022,Mexico City 2022,0.0,1,1,1,0,0,1
+Notified × national confirmation fraction,Case definition,Mexico City,2023,Mexico City 2023,0.0,1,1,1,0,0,1
+Notified × national confirmation fraction,Case definition,Mexico City,2024,Mexico City 2024,0.0,1,1,1,0,0,1
+Notified × national confirmation fraction,Case definition,Mexico City,2025,Mexico City 2025,0.0,1,1,1,0,0,1
+All notified (probable) cases,Case definition,Guerrero,2022,Guerrero 2022,101.9,3,3,3,1,0,0
+All notified (probable) cases,Case definition,Guerrero,2023,Guerrero 2023,604.7,4,4,5,1,1,1
+All notified (probable) cases,Case definition,Guerrero,2024,Guerrero 2024,1299.8,4,4,5,1,1,1
+All notified (probable) cases,Case definition,Guerrero,2025,Guerrero 2025,233.3,3,4,5,1,0,0
+All notified (probable) cases,Case definition,Yucatan,2022,Yucatán 2022,79.4,2,3,3,0,0,1
+All notified (probable) cases,Case definition,Yucatan,2023,Yucatán 2023,2067.1,4,4,5,1,1,1
+All notified (probable) cases,Case definition,Yucatan,2024,Yucatán 2024,227.2,3,4,5,1,0,0
+All notified (probable) cases,Case definition,Yucatan,2025,Yucatán 2025,161.3,3,3,3,1,1,1
+All notified (probable) cases,Case definition,Mexico City,2022,Mexico City 2022,0.0,1,1,1,0,0,1
+All notified (probable) cases,Case definition,Mexico City,2023,Mexico City 2023,0.0,1,1,1,0,0,1
+All notified (probable) cases,Case definition,Mexico City,2024,Mexico City 2024,0.0,1,1,1,0,0,1
+All notified (probable) cases,Case definition,Mexico City,2025,Mexico City 2025,0.0,1,1,1,0,0,1
+Mortality: deaths per 100 severe cases,Mortality metric,Guerrero,2022,Guerrero 2022,25.4,2,3,2,0,0,1
+Mortality: deaths per 100 severe cases,Mortality metric,Guerrero,2023,Guerrero 2023,145.7,4,4,3,1,1,1
+Mortality: deaths per 100 severe cases,Mortality metric,Guerrero,2024,Guerrero 2024,194.9,5,3,3,1,1,1
+Mortality: deaths per 100 severe cases,Mortality metric,Guerrero,2025,Guerrero 2025,14.2,3,3,2,0,0,1
+Mortality: deaths per 100 severe cases,Mortality metric,Yucatan,2022,Yucatán 2022,21.4,1,3,2,0,0,1
+Mortality: deaths per 100 severe cases,Mortality metric,Yucatan,2023,Yucatán 2023,427.9,5,4,5,1,1,1
+Mortality: deaths per 100 severe cases,Mortality metric,Yucatan,2024,Yucatán 2024,15.2,1,3,2,0,0,1
+Mortality: deaths per 100 severe cases,Mortality metric,Yucatan,2025,Yucatán 2025,8.0,3,2,2,0,1,0
+Mortality: deaths per 100 severe cases,Mortality metric,Mexico City,2022,Mexico City 2022,0.0,1,1,1,0,0,1
+Mortality: deaths per 100 severe cases,Mortality metric,Mexico City,2023,Mexico City 2023,0.0,1,1,1,0,0,1
+Mortality: deaths per 100 severe cases,Mortality metric,Mexico City,2024,Mexico City 2024,0.0,1,1,1,0,0,1
+Mortality: deaths per 100 severe cases,Mortality metric,Mexico City,2025,Mexico City 2025,0.0,1,1,1,0,0,1
+"Mortality: deaths per 100,000",Mortality metric,Guerrero,2022,Guerrero 2022,25.4,2,3,2,0,0,1
+"Mortality: deaths per 100,000",Mortality metric,Guerrero,2023,Guerrero 2023,145.7,4,4,3,1,1,1
+"Mortality: deaths per 100,000",Mortality metric,Guerrero,2024,Guerrero 2024,194.9,5,3,3,1,1,1
+"Mortality: deaths per 100,000",Mortality metric,Guerrero,2025,Guerrero 2025,14.2,2,3,2,0,0,1
+"Mortality: deaths per 100,000",Mortality metric,Yucatan,2022,Yucatán 2022,21.4,1,3,2,0,0,1
+"Mortality: deaths per 100,000",Mortality metric,Yucatan,2023,Yucatán 2023,427.9,5,4,5,1,1,1
+"Mortality: deaths per 100,000",Mortality metric,Yucatan,2024,Yucatán 2024,15.2,1,3,2,0,0,1
+"Mortality: deaths per 100,000",Mortality metric,Yucatan,2025,Yucatán 2025,8.0,1,2,2,0,1,0
+"Mortality: deaths per 100,000",Mortality metric,Mexico City,2022,Mexico City 2022,0.0,1,1,1,0,0,1
+"Mortality: deaths per 100,000",Mortality metric,Mexico City,2023,Mexico City 2023,0.0,1,1,1,0,0,1
+"Mortality: deaths per 100,000",Mortality metric,Mexico City,2024,Mexico City 2024,0.0,1,1,1,0,0,1
+"Mortality: deaths per 100,000",Mortality metric,Mexico City,2025,Mexico City 2025,0.0,1,1,1,0,0,1
+Mortality: v1 constant cluster,Mortality metric,Guerrero,2022,Guerrero 2022,25.4,2,3,2,0,0,1
+Mortality: v1 constant cluster,Mortality metric,Guerrero,2023,Guerrero 2023,145.7,3,4,3,1,1,1
+Mortality: v1 constant cluster,Mortality metric,Guerrero,2024,Guerrero 2024,194.9,4,3,3,1,1,1
+Mortality: v1 constant cluster,Mortality metric,Guerrero,2025,Guerrero 2025,14.2,2,3,2,0,0,1
+Mortality: v1 constant cluster,Mortality metric,Yucatan,2022,Yucatán 2022,21.4,2,3,2,0,0,1
+Mortality: v1 constant cluster,Mortality metric,Yucatan,2023,Yucatán 2023,427.9,4,4,5,1,1,1
+Mortality: v1 constant cluster,Mortality metric,Yucatan,2024,Yucatán 2024,15.2,2,3,2,0,0,1
+Mortality: v1 constant cluster,Mortality metric,Yucatan,2025,Yucatán 2025,8.0,2,2,2,0,1,0
+Mortality: v1 constant cluster,Mortality metric,Mexico City,2022,Mexico City 2022,0.0,1,1,1,0,0,1
+Mortality: v1 constant cluster,Mortality metric,Mexico City,2023,Mexico City 2023,0.0,1,1,1,0,0,1
+Mortality: v1 constant cluster,Mortality metric,Mexico City,2024,Mexico City 2024,0.0,1,1,1,0,0,1
+Mortality: v1 constant cluster,Mortality metric,Mexico City,2025,Mexico City 2025,0.0,1,1,1,0,0,1
+No Otis disruption indicator,Hand-coded indicators,Guerrero,2022,Guerrero 2022,25.4,2,3,2,0,0,1
+No Otis disruption indicator,Hand-coded indicators,Guerrero,2023,Guerrero 2023,145.7,4,3,3,1,1,1
+No Otis disruption indicator,Hand-coded indicators,Guerrero,2024,Guerrero 2024,194.9,5,3,3,1,1,1
+No Otis disruption indicator,Hand-coded indicators,Guerrero,2025,Guerrero 2025,14.2,3,3,2,0,0,1
+No Otis disruption indicator,Hand-coded indicators,Yucatan,2022,Yucatán 2022,21.4,2,3,2,0,0,1
+No Otis disruption indicator,Hand-coded indicators,Yucatan,2023,Yucatán 2023,427.9,4,4,5,1,1,1
+No Otis disruption indicator,Hand-coded indicators,Yucatan,2024,Yucatán 2024,15.2,1,3,2,0,0,1
+No Otis disruption indicator,Hand-coded indicators,Yucatan,2025,Yucatán 2025,8.0,2,2,2,0,1,0
+No Otis disruption indicator,Hand-coded indicators,Mexico City,2022,Mexico City 2022,0.0,1,1,1,0,0,1
+No Otis disruption indicator,Hand-coded indicators,Mexico City,2023,Mexico City 2023,0.0,1,1,1,0,0,1
+No Otis disruption indicator,Hand-coded indicators,Mexico City,2024,Mexico City 2024,0.0,1,1,1,0,0,1
+No Otis disruption indicator,Hand-coded indicators,Mexico City,2025,Mexico City 2025,0.0,1,1,1,0,0,1
+v1 indicators (Guerrero 2024 shock; CDMX 2022-only),Hand-coded indicators,Guerrero,2022,Guerrero 2022,25.4,2,3,2,0,0,1
+v1 indicators (Guerrero 2024 shock; CDMX 2022-only),Hand-coded indicators,Guerrero,2023,Guerrero 2023,145.7,4,4,3,1,1,1
+v1 indicators (Guerrero 2024 shock; CDMX 2022-only),Hand-coded indicators,Guerrero,2024,Guerrero 2024,194.9,5,4,3,1,1,1
+v1 indicators (Guerrero 2024 shock; CDMX 2022-only),Hand-coded indicators,Guerrero,2025,Guerrero 2025,14.2,3,3,2,0,0,1
+v1 indicators (Guerrero 2024 shock; CDMX 2022-only),Hand-coded indicators,Yucatan,2022,Yucatán 2022,21.4,2,3,2,0,0,1
+v1 indicators (Guerrero 2024 shock; CDMX 2022-only),Hand-coded indicators,Yucatan,2023,Yucatán 2023,427.9,4,4,5,1,1,1
+v1 indicators (Guerrero 2024 shock; CDMX 2022-only),Hand-coded indicators,Yucatan,2024,Yucatán 2024,15.2,1,3,2,0,0,1
+v1 indicators (Guerrero 2024 shock; CDMX 2022-only),Hand-coded indicators,Yucatan,2025,Yucatán 2025,8.0,2,2,2,0,1,0
+v1 indicators (Guerrero 2024 shock; CDMX 2022-only),Hand-coded indicators,Mexico City,2022,Mexico City 2022,0.0,1,1,1,0,0,1
+v1 indicators (Guerrero 2024 shock; CDMX 2022-only),Hand-coded indicators,Mexico City,2023,Mexico City 2023,0.0,1,2,1,0,0,1
+v1 indicators (Guerrero 2024 shock; CDMX 2022-only),Hand-coded indicators,Mexico City,2024,Mexico City 2024,0.0,1,2,1,0,0,1
+v1 indicators (Guerrero 2024 shock; CDMX 2022-only),Hand-coded indicators,Mexico City,2025,Mexico City 2025,0.0,1,2,1,0,0,1

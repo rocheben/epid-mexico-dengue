@@ -1,0 +1,12 @@
+,Guerrero 2022,Guerrero 2023,Guerrero 2024,Guerrero 2025,Yucatán 2022,Yucatán 2023,Yucatán 2024,Yucatán 2025,Mexico City 2022,Mexico City 2023,Mexico City 2024,Mexico City 2025
+Sanitary—transmission,Low,Moderate,High,Low,Low,High,Low,Low,Low,Low,Low,Low
+Sanitary—mortality (CFR),Moderate,High,High,High,Moderate,Moderate,Low,Moderate,Low,Low,Low,Low
+Social—perception,Intermediate,Intermediate,Intermediate,Intermediate,Intermediate,Intermediate,Intermediate,Intermediate,Neutral,Neutral,Neutral,Neutral
+Social—social severity,Moderate,High,Moderate,Moderate,Moderate,High,Moderate,Low,Low,Low,Low,Low
+Economic—indirect burden,Moderate,Moderate,Moderate,Moderate,Moderate,High,Moderate,Moderate,Low,Low,Low,Low
+Economic—direct cost,Low,Moderate,Moderate,Low,Low,High,Low,Low,Low,Low,Low,Low
+Sanitary dimension (1–5),2,4,5,3,2,4,1,2,1,1,1,1
+Social dimension (1–5),3,4,3,3,3,4,3,2,1,1,1,1
+Economic dimension (1–5),2,3,3,2,2,5,2,2,1,1,1,1
+EPID classification (all three ≥ 3),Below threshold,Local EPID,Local EPID,Below threshold,Below threshold,Local EPID,Below threshold,Below threshold,Below threshold,Below threshold,Below threshold,Below threshold
+Response deployed (protocol),Routine,Intensified,Intensified,Routine,Routine,Intensified,Routine,Intensified,Routine,Routine,Routine,Routine

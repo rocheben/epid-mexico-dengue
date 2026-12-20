@@ -1,0 +1,195 @@
+{
+  "scores": {
+    "Guerrero 2022": [
+      2,
+      3,
+      2
+    ],
+    "Guerrero 2023": [
+      4,
+      4,
+      3
+    ],
+    "Guerrero 2024": [
+      5,
+      3,
+      3
+    ],
+    "Guerrero 2025": [
+      3,
+      3,
+      2
+    ],
+    "Yucat\u00e1n 2022": [
+      2,
+      3,
+      2
+    ],
+    "Yucat\u00e1n 2023": [
+      4,
+      4,
+      5
+    ],
+    "Yucat\u00e1n 2024": [
+      1,
+      3,
+      2
+    ],
+    "Yucat\u00e1n 2025": [
+      2,
+      2,
+      2
+    ],
+    "Mexico City 2022": [
+      1,
+      1,
+      1
+    ],
+    "Mexico City 2023": [
+      1,
+      1,
+      1
+    ],
+    "Mexico City 2024": [
+      1,
+      1,
+      1
+    ],
+    "Mexico City 2025": [
+      1,
+      1,
+      1
+    ]
+  },
+  "epid": {
+    "Guerrero 2022": 0,
+    "Guerrero 2023": 1,
+    "Guerrero 2024": 1,
+    "Guerrero 2025": 0,
+    "Yucat\u00e1n 2022": 0,
+    "Yucat\u00e1n 2023": 1,
+    "Yucat\u00e1n 2024": 0,
+    "Yucat\u00e1n 2025": 0,
+    "Mexico City 2022": 0,
+    "Mexico City 2023": 0,
+    "Mexico City 2024": 0,
+    "Mexico City 2025": 0
+  },
+  "incidence_CONAPO": {
+    "Guerrero 2022": 25.4,
+    "Guerrero 2023": 145.7,
+    "Guerrero 2024": 194.9,
+    "Guerrero 2025": 14.2,
+    "Yucat\u00e1n 2022": 21.4,
+    "Yucat\u00e1n 2023": 427.9,
+    "Yucat\u00e1n 2024": 15.2,
+    "Yucat\u00e1n 2025": 8.0,
+    "Mexico City 2022": 0.0,
+    "Mexico City 2023": 0.0,
+    "Mexico City 2024": 0.0,
+    "Mexico City 2025": 0.0
+  },
+  "concordance_primary": "11/12",
+  "mismatch_primary": [
+    "Yucat\u00e1n 2025"
+  ],
+  "concordance_transmission_linked": "12/12",
+  "rules": {
+    "primary_12": 0,
+    "transmission_linked_12": 39,
+    "primary_2022_2024": 57,
+    "submitted_coding_2022_2024": 0,
+    "incidence_threshold_reproduces_primary": false,
+    "incidence_threshold_reproduces_transmission_linked": true,
+    "incidence_threshold_reproduces_EPID": true
+  },
+  "epid_equals_incidence_gt_50_for_G_Y": true,
+  "yucatan23_ge_guerrero23": true,
+  "yucatan_2022_2023_rise_pct": 1926,
+  "guerrero_2022_2023_rise_pct": 475,
+  "yucatan_2023_2024_fall_confirmed_pct": 96.4,
+  "yucatan_2023_2024_fall_notified_pct": 88.9,
+  "national_confirmed_incidence_CONAPO": {
+    "2022": 9.9,
+    "2023": 43.0,
+    "2024": 95.5,
+    "2025": 16.8
+  },
+  "sensitivity": [
+    {
+      "scenario": "Primary (closure, CONAPO 2020-2070, CFR)",
+      "n_EPID": 3,
+      "concordance": 11,
+      "changed_vs_primary": "none"
+    },
+    {
+      "scenario": "INEGI 2020 denominators",
+      "n_EPID": 3,
+      "concordance": 11,
+      "changed_vs_primary": "none"
+    },
+    {
+      "scenario": "Panorama-implied denominators (CONAPO 2010-2030)",
+      "n_EPID": 3,
+      "concordance": 11,
+      "changed_vs_primary": "none"
+    },
+    {
+      "scenario": "Week-52/53 vintage",
+      "n_EPID": 3,
+      "concordance": 11,
+      "changed_vs_primary": "none"
+    },
+    {
+      "scenario": "Notified \u00d7 national confirmation fraction",
+      "n_EPID": 3,
+      "concordance": 11,
+      "changed_vs_primary": "none"
+    },
+    {
+      "scenario": "All notified (probable) cases",
+      "n_EPID": 7,
+      "concordance": 9,
+      "changed_vs_primary": "Guerrero 2022, Guerrero 2025, Yucat\u00e1n 2024, Yucat\u00e1n 2025"
+    },
+    {
+      "scenario": "Mortality: deaths per 100 severe cases",
+      "n_EPID": 3,
+      "concordance": 11,
+      "changed_vs_primary": "none"
+    },
+    {
+      "scenario": "Mortality: deaths per 100,000",
+      "n_EPID": 3,
+      "concordance": 11,
+      "changed_vs_primary": "none"
+    },
+    {
+      "scenario": "Mortality: v1 constant cluster",
+      "n_EPID": 3,
+      "concordance": 11,
+      "changed_vs_primary": "none"
+    },
+    {
+      "scenario": "No Otis disruption indicator",
+      "n_EPID": 3,
+      "concordance": 11,
+      "changed_vs_primary": "none"
+    },
+    {
+      "scenario": "v1 indicators (Guerrero 2024 shock; CDMX 2022-only)",
+      "n_EPID": 3,
+      "concordance": 11,
+      "changed_vs_primary": "none"
+    }
+  ],
+  "min_margin": {
+    "label": "Guerrero 2022",
+    "fold": 1.97,
+    "direction": "up"
+  },
+  "mc_min_preserved_sigma0_69": {
+    "label": "Guerrero 2022",
+    "p_preserved_sigma0.69": 0.84
+  }
+}

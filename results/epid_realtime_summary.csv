@@ -1,0 +1,9 @@
+state,year,weeks_with_call,year_close_call,first_call_week,first_call_bulletin,ytd_incidence_at_first_call,deaths_at_first_call,first_response_week,first_response_date,first_response_indicator,call_minus_response_weeks
+Guerrero,2022,0,0,,,,,,,,
+Guerrero,2023,10,1,43.0,2023-10-30,51.5,7.0,34.0,2023-08-26,SGI-SP priority state (I2),9.0
+Guerrero,2024,39,1,14.0,2024-04-08,77.0,5.0,2.0,2024-01-07,"federal surge in Acapulco (I3, I5)",12.0
+Guerrero,2025,0,0,,,,,,,,
+Yucatan,2022,0,0,,,,,,,,
+Yucatan,2023,20,1,30.0,2023-07-31,50.6,2.0,34.0,2023-08-26,SGI-SP priority state (I2),-4.0
+Yucatan,2024,0,0,,,,,,,,
+Yucatan,2025,0,0,,,,,,,,

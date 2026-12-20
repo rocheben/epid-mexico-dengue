@@ -1,0 +1,12 @@
+scenario,n_EPID,concordance,changed_vs_primary
+"Primary (closure, CONAPO 2020-2070, CFR)",3,11,none
+INEGI 2020 denominators,3,11,none
+Panorama-implied denominators (CONAPO 2010-2030),3,11,none
+Week-52/53 vintage,3,11,none
+Notified × national confirmation fraction,3,11,none
+All notified (probable) cases,7,9,"Guerrero 2022, Guerrero 2025, Yucatán 2024, Yucatán 2025"
+Mortality: deaths per 100 severe cases,3,11,none
+"Mortality: deaths per 100,000",3,11,none
+Mortality: v1 constant cluster,3,11,none
+No Otis disruption indicator,3,11,none
+v1 indicators (Guerrero 2024 shock; CDMX 2022-only),3,11,none

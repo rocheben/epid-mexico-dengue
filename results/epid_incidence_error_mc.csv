@@ -1,0 +1,13 @@
+state,year,label,p_preserved_sigma0.25,p_preserved_sigma0.69
+Guerrero,2022,Guerrero 2022,0.996,0.84
+Guerrero,2023,Guerrero 2023,1.0,0.938
+Guerrero,2024,Guerrero 2024,1.0,0.975
+Guerrero,2025,Guerrero 2025,1.0,0.96
+Yucatan,2022,Yucatán 2022,1.0,0.891
+Yucatan,2023,Yucatán 2023,1.0,0.999
+Yucatan,2024,Yucatán 2024,1.0,0.999
+Yucatan,2025,Yucatán 2025,1.0,0.995
+Mexico City,2022,Mexico City 2022,1.0,1.0
+Mexico City,2023,Mexico City 2023,1.0,1.0
+Mexico City,2024,Mexico City 2024,1.0,1.0
+Mexico City,2025,Mexico City 2025,1.0,1.0

@@ -1,0 +1,125 @@
+      state  year  incidence  sanitary  social  economic  epid  deployed
+   Guerrero  2022       25.4         2       3         2     0         0
+   Guerrero  2023      145.7         4       4         3     1         1
+   Guerrero  2024      194.9         5       3         3     1         1
+   Guerrero  2025       14.2         3       3         2     0         0
+    Yucatan  2022       21.4         2       3         2     0         0
+    Yucatan  2023      427.9         4       4         5     1         1
+    Yucatan  2024       15.2         1       3         2     0         0
+    Yucatan  2025        8.0         2       2         2     0         1
+Mexico City  2022        0.0         1       1         1     0         0
+Mexico City  2023        0.0         1       1         1     0         0
+Mexico City  2024        0.0         1       1         1     0         0
+Mexico City  2025        0.0         1       1         1     0         0
+{
+ "concordance_primary": "11/12",
+ "mismatch_primary": [
+  "Yucat\u00e1n 2025"
+ ],
+ "concordance_transmission_linked": "12/12",
+ "rules": {
+  "primary_12": 0,
+  "transmission_linked_12": 39,
+  "primary_2022_2024": 57,
+  "submitted_coding_2022_2024": 0,
+  "incidence_threshold_reproduces_primary": false,
+  "incidence_threshold_reproduces_transmission_linked": true,
+  "incidence_threshold_reproduces_EPID": true
+ },
+ "epid_equals_incidence_gt_50_for_G_Y": true,
+ "yucatan23_ge_guerrero23": true,
+ "min_margin": {
+  "label": "Guerrero 2022",
+  "fold": 1.97,
+  "direction": "up"
+ },
+ "mc_min_preserved_sigma0_69": {
+  "label": "Guerrero 2022",
+  "p_preserved_sigma0.69": 0.84
+ }
+}
+                                           scenario  n_EPID  concordance                                       changed_vs_primary
+           Primary (closure, CONAPO 2020-2070, CFR)       3           11                                                     none
+                            INEGI 2020 denominators       3           11                                                     none
+   Panorama-implied denominators (CONAPO 2010-2030)       3           11                                                     none
+                                 Week-52/53 vintage       3           11                                                     none
+          Notified × national confirmation fraction       3           11                                                     none
+                      All notified (probable) cases       7            9 Guerrero 2022, Guerrero 2025, Yucatán 2024, Yucatán 2025
+             Mortality: deaths per 100 severe cases       3           11                                                     none
+                      Mortality: deaths per 100,000       3           11                                                     none
+                     Mortality: v1 constant cluster       3           11                                                     none
+                       No Otis disruption indicator       3           11                                                     none
+v1 indicators (Guerrero 2024 shock; CDMX 2022-only)       3           11                                                     none
+      state  year  weeks_with_call  year_close_call  first_call_week first_call_bulletin  ytd_incidence_at_first_call  deaths_at_first_call  first_response_week first_response_date            first_response_indicator  call_minus_response_weeks
+0  Guerrero  2022                0                0              NaN                 NaN                          NaN                   NaN                  NaN                 NaN                                 NaN                        NaN
+1  Guerrero  2023               10                1             43.0          2023-10-30                         51.5                   7.0                 34.0          2023-08-26          SGI-SP priority state (I2)                        9.0
+2  Guerrero  2024               39                1             14.0          2024-04-08                         77.0                   5.0                  2.0          2024-01-07  federal surge in Acapulco (I3, I5)                       12.0
+3  Guerrero  2025                0                0              NaN                 NaN                          NaN                   NaN                  NaN                 NaN                                 NaN                        NaN
+4   Yucatan  2022                0                0              NaN                 NaN                          NaN                   NaN                  NaN                 NaN                                 NaN                        NaN
+5   Yucatan  2023               20                1             30.0          2023-07-31                         50.6                   2.0                 34.0          2023-08-26          SGI-SP priority state (I2)                       -4.0
+6   Yucatan  2024                0                0              NaN                 NaN                          NaN                   NaN                  NaN                 NaN                                 NaN                        NaN
+7   Yucatan  2025                0                0              NaN                 NaN                          NaN                   NaN                  NaN                 NaN                                 NaN                        NaN
+{
+ "baseline_local_EPID": [
+  "Guerrero 2023",
+  "Guerrero 2024",
+  "Yucatán 2023"
+ ],
+ "one_at_a_time_scenarios": 40,
+ "one_at_a_time_scenarios_changing_any_classification": 0,
+ "one_at_a_time_changes": [],
+ "joint_combinations": 3125,
+ "joint_combinations_identical_to_baseline": 2875,
+ "joint_percent_identical": 92.0,
+ "joint_distribution_of_number_of_local_EPID": {
+  "3": 2875,
+  "4": 250
+ },
+ "joint_by_state_year": {
+  "Guerrero 2022": 8.0,
+  "Guerrero 2023": 100.0,
+  "Guerrero 2024": 100.0,
+  "Guerrero 2025": 0.0,
+  "Yucatán 2022": 0.0,
+  "Yucatán 2023": 100.0,
+  "Yucatán 2024": 0.0,
+  "Yucatán 2025": 0.0,
+  "Mexico City 2022": 0.0,
+  "Mexico City 2023": 0.0,
+  "Mexico City 2024": 0.0,
+  "Mexico City 2025": 0.0
+ },
+ "trigger": [
+  {
+   "trigger_level": 2,
+   "n_local_EPID": 7,
+   "local_EPID": "Guerrero 2022; Guerrero 2023; Guerrero 2024; Guerrero 2025; Yucatán 2022; Yucatán 2023; Yucatán 2025",
+   "agreement_literal": 9,
+   "agreement_transmission_linked": 8
+  },
+  {
+   "trigger_level": 3,
+   "n_local_EPID": 3,
+   "local_EPID": "Guerrero 2023; Guerrero 2024; Yucatán 2023",
+   "agreement_literal": 11,
+   "agreement_transmission_linked": 12
+  },
+  {
+   "trigger_level": 4,
+   "n_local_EPID": 1,
+   "local_EPID": "Yucatán 2023",
+   "agreement_literal": 9,
+   "agreement_transmission_linked": 10
+  }
+ ]
+}
+      state  year  weeks_with_call  year_close_call  first_call_week first_call_bulletin  ytd_incidence_at_first_call  deaths_at_first_call  first_response_week first_response_date            first_response_indicator  call_minus_response_weeks
+0  Guerrero  2022                0                0              NaN                 NaN                          NaN                   NaN                  NaN                 NaN                                 NaN                        NaN
+1  Guerrero  2023               10                1             43.0          2023-10-30                         51.5                   7.0                 34.0          2023-08-26          SGI-SP priority state (I2)                        9.0
+2  Guerrero  2024               39                1             14.0          2024-04-08                         77.0                   5.0                  2.0          2024-01-07  federal surge in Acapulco (I3, I5)                       12.0
+3  Guerrero  2025                0                0              NaN                 NaN                          NaN                   NaN                  NaN                 NaN                                 NaN                        NaN
+4   Yucatan  2022                0                0              NaN                 NaN                          NaN                   NaN                  NaN                 NaN                                 NaN                        NaN
+5   Yucatan  2023               20                1             30.0          2023-07-31                         50.6                   2.0                 34.0          2023-08-26          SGI-SP priority state (I2)                       -4.0
+6   Yucatan  2024                0                0              NaN                 NaN                          NaN                   NaN                  NaN                 NaN                                 NaN                        NaN
+7   Yucatan  2025                0                0              NaN                 NaN                          NaN                   NaN                  NaN                 NaN                                 NaN                        NaN
+appendix figures written: ['FigureS1_continuum.png', 'FigureS2_data_provenance.pdf', 'FigureS2_data_provenance.png', 'FigureS3_confirmation_fraction.pdf', 'FigureS3_confirmation_fraction.png', 'FigureS4_sensitivity_grid.pdf', 'FigureS4_sensitivity_grid.png', 'FigureS5_boundary_margins.pdf', 'FigureS5_boundary_margins.png', 'FigureS6_mds.pdf', 'FigureS6_mds.png']
